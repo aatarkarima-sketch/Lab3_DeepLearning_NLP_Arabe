@@ -1,7 +1,6 @@
 # Lab 3 – Deep Learning : Sequence Models & Transformers (NLP arabe)
 
-**Université Abdelmalek Essaadi – FST Tanger – Département Génie Informatique**
-**Master MBD – Deep Learning – Pr. ELAACHAK Lotfi**
+**Université Abdelmalek Essaadi  FST Tanger  Département Génie Informatique**
 **Étudiant(e) :** AATAR KARIMA
 
 ## Contenu du dépôt
@@ -60,7 +59,7 @@ Grid search sur `lr` ∈ {1e-3, 3e-3}, `hid` ∈ {64, 128}, `dropout` ∈ {0,3 ;
 - **Limites** : petit corpus déséquilibré, score automatique, un seul découpage et une seule graine. Les écarts entre modèles restent indicatifs.
 
 ## Partie 2 – Génération de texte avec GPT-2
-- Modèle : `aubmindlab/aragpt2-base` (135 M de paramètres) via 🤗 `transformers` (successeur de `pytorch-transformers`). GPT-2 original étant anglais, une version arabe a été choisie.
+- Modèle : `aubmindlab/aragpt2-base` (135 M de paramètres) via  `transformers` (successeur de `pytorch-transformers`). GPT-2 original étant anglais, une version arabe a été choisie.
 - Dataset de fine-tuning : 128 textes arabes pertinents (score ≥ 6), soit 81 blocs de 128 tokens.
 - Entraînement : 3 epochs, AdamW, `lr = 5e-5`. Perte : 7,66 → 5,16 ; perplexité : 2 115 → 174.
 - Génération : `top_k=50`, `top_p=0.95`, `temperature=0.8`, `repetition_penalty=1.2`, `no_repeat_ngram_size=3`.

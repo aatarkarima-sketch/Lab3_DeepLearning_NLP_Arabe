@@ -1,7 +1,7 @@
 # Lab 3 – Deep Learning : Sequence Models & Transformers (NLP arabe)
 
 **Master MBD – FST Tanger – Pr. ELAACHAK Lotfi**
-**Étudiant(e) :** _Nom Prénom_
+**Étudiant(e) :** AATAR KARIMA
 
 ## Contenu du dépôt
 | Fichier | Description |

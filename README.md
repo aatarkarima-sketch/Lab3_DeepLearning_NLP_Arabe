@@ -2,7 +2,7 @@
 
 **Université Abdelmalek Essaadi – FST Tanger – Département Génie Informatique**
 **Master MBD – Deep Learning – Pr. ELAACHAK Lotfi**
-**Étudiant(e) :** _Nom Prénom_
+**Étudiant(e) :** AATAR KARIMA
 
 ## Contenu du dépôt
 | Fichier | Description |
